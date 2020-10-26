@@ -32,6 +32,8 @@ pip install -i 镜像源 包名，例如： `pip install -i https://mirrors.aliy
 `trusted-host=aliyun.com` \
 在window下，在%USERPROFILE%目录下创建pip目录，再新建文件pip.ini。内容同上。 \
 USERPROFILE文件夹路径可通过`set USERPROFILE`命令查询。\
+
+
 镜像源设置后可通过`pip config list`查看。
 
 # labelImg标注
