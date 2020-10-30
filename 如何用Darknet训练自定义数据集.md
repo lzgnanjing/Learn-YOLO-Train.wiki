@@ -4,7 +4,7 @@ Windows平台的训练方式和Ubuntu平台是一样的。
 
 # 准备工作
 训练前需要准备以下文件：
-1. Darkent代码编译后得到的可执行文件
+1. Darknet代码编译后得到的可执行文件
 1. 自定义数据集切分为训练集和验证集。文件路径分别保存到train.txt和valid.txt中。
 1. 修改yolov4-tiny-custom.cfg文件中必须的参数。
 1. 预训练模型yolov4-tiny.conv.29
